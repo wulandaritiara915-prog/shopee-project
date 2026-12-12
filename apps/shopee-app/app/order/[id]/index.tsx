@@ -262,4 +262,4 @@ export default function OrderDetailScreen() {
       </SafeAreaView>
     </BottomSheetModalProvider>
   )
-}
+}https://s.shopee.co.id/8KrmldJqKW
