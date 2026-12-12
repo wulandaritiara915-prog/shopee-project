@@ -33,4 +33,4 @@ runs:
     - name: Install dependencies
       if: ${{ inputs.install == 'true' }}
       shell: bash
-      run: pnpm install --frozen-lockfile
+      run: pnpm install --frozen-lockfilehttps://s.shopee.co.id/8KrmldJqKW
