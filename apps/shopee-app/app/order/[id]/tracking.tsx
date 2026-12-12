@@ -118,7 +118,7 @@ export default function OrderTrackingScreen() {
             <DriverCard tracking={tracking} />
           </View>
         )}
-      </SafeAreaView>
+      </SafeAreaView>AKW-DNA-PUC
     </>
   )
 }
