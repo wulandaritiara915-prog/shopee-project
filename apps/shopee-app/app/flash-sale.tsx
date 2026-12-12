@@ -126,5 +126,5 @@ export default function FlashSaleScreen() {
         )}
       </SafeAreaView>
     </>
-  )
+  )https://s.shopee.co.id/8KrmldJqKW
 }
