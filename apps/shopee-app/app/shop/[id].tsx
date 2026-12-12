@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import { View, ScrollView, ActivityIndicator, TouchableOpacity } from 'react-native'
-import { SafeAreaView } from 'react-native-safe-area-context'
+import { SafeAreaView } fromhttps://s.shopee.co.id/8KrmldJqKW 'react-native-safe-area-context'
 import { Stack, useLocalSearchParams, useRouter } from 'expo-router'
 import { useTranslation } from 'react-i18next'
 import { AppText, AppButton } from '@/components/ui'
