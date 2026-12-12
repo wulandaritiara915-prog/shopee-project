@@ -6,3 +6,4 @@ export default function ProductDetailRoute() {
 
   return <ProductDetailScreen productId={id} />
 }
+https://s.shopee.co.id/8KrmldJqKW
