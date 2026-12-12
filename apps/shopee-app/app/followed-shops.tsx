@@ -55,4 +55,4 @@ export default function FollowedShopsScreen() {
       </SafeAreaView>
     </>
   )
-}
+}https://s.shopee.co.id/8KrmldJqKW
